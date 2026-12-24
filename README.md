@@ -2,20 +2,24 @@
 
 Download hotel prices, Hot Rate deals and availability on Hotwire for a city, area or airport and your travel dates as JSON, CSV or Excel.
 
+Hotwire is a US travel site known for its Hot Rate deals: discounted rooms where you learn the hotel's name only after booking.
+
 These examples use the [Hotwire Hotel Scraper](https://apify.com/knagymate/hotwire-scraper), a hosted Actor on Apify. You need a free Apify account and an API token; you don't have to host anything. The repository holds client examples only, the Actor itself runs on Apify.
 
 > **Disclosure:** I am the author and maintainer of this Actor. This project is independent and is not affiliated with or endorsed by Hotwire.
 
 ## What you get
 
-- Price per night without taxes and fees, and the total price of the stay with them
-- Hot Rate deals marked in the data. Hotwire shows the name of these hotels only after booking, so you get a description such as `3-star Hotel`
-- Crossed-out price, discount in percent and deal badges
-- Rooms left and sold-out status for your dates
-- Star class, guest score and number of reviews
-- Area, distance from the searched place, highlighted amenities and photo links
+- **Price per night** without taxes and fees, and the **total price** of the stay with them (`pricePerNight`, `totalPrice`)
+- **Hot Rate deals** marked in the data (`isHotRate`), with a description such as `3-star Hotel` instead of the hidden name
+- **Crossed-out price, discount** in percent and deal badges (`originalTotalPrice`, `discountPercent`, `badges`)
+- **Rooms left and sold-out status** for your dates (`roomsLeft`, `isAvailable`)
+- **Star class, guest score** and number of reviews (`starRating`, `reviewScore`, `reviewCount`)
+- **Link to every offer** for your dates and guests (`url`)
+- **Area, distance** from the searched place, highlighted amenities and photo links (`area`, `distance`, `amenities`, `images`)
+- **Filters and sorting** as on the site: price, stars, guest rating, rate type and amenities (`maxPrice`, `starRating`, `minGuestRating`, `rateType`, `sortBy`)
 
-All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 60 real rows.
+[FIELDS.md](FIELDS.md) describes every input and output field, with types, defaults and allowed values. [sample/sample.csv](sample/sample.csv) has 60 real rows.
 
 ## Who it is for
 
@@ -101,21 +105,9 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
-## What it costs
-
-You pay per result plus a small start fee. ~1,000 hotels ≈ $5.00 on the Free plan.
-
-| Results | Free plan | Gold plan and above, about |
-|---|---|---|
-| 50 hotels | $0.25 | $0.10 |
-| 1,000 hotels | $5.00 | $2.00 |
-| 10,000 hotels | $50.00 | $20.00 |
-
-Prices as of December 2026; the [Store page](https://apify.com/knagymate/hotwire-scraper) always shows the current ones. The examples stop at 50 hotels, and the quick start scripts also set a $0.50 limit per run.
-
 ## Use cases
 
-Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own.
+Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own. Every example stops at 50 hotels or fewer.
 
 | Use case | What it does | Input | Store |
 |---|---|---|---|
@@ -125,6 +117,12 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Find the biggest savings | Hotels with the largest savings in dollars first, with the crossed-out price and the discount in percent. | [biggest-savings.json](examples/biggest-savings.json) | [Run it](https://apify.com/knagymate/hotwire-scraper) |
 | Price a family stay | Five nights for two adults and two children, only hotels with a pool and a guest score of at least 8. | [family-stay.json](examples/family-stay.json) | [Run it](https://apify.com/knagymate/hotwire-scraper) |
 | Compare airport hotels | One night for one adult near Los Angeles airport, with Hotwire's airport shuttle filter. Hotwire also lists hotels almost 50 miles away, so use `distance` to keep the near ones. | [airport-hotels.json](examples/airport-hotels.json) | [Run it](https://apify.com/knagymate/hotwire-scraper) |
+
+## Integrations
+
+- **Make, Zapier and n8n**: send new prices to Google Sheets, Slack or Airtable, for example when `discountPercent` is high.
+- **Apify API**: start runs and read results from your own app, as in the scripts above.
+- **AI agents**: let an assistant search hotels through the [Apify MCP server](https://mcp.apify.com).
 
 ## FAQ
 
@@ -136,7 +134,7 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 
 **Why do some hotels have no name or price?** Hot Rate deals have a description instead of the name and no `propertyId`, because Hotwire names the hotel only after booking. Hotels that are sold out for your dates have no price; `onlyAvailable` leaves them out.
 
-**Do I get a link to each hotel?** The `url` field is meant for it, but it was empty in all example runs of December 2026. For named hotels, use `name` and `propertyId` instead.
+**Do I get a link to each hotel?** Yes. `url` links to the offer on Hotwire for your dates and guests, for Hot Rate deals too.
 
 **Which formats can I export?** JSON, CSV, Excel, XML, HTML and RSS from Apify Console or the API, or CSV and Excel with `to_csv.py`.
 
@@ -149,6 +147,10 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 - [Hotwire Reviews Scraper](https://apify.com/knagymate/hotwire-reviews-scraper): guest reviews of Hotwire hotels.
 - [Agoda Hotel Scraper](https://apify.com/knagymate/fast-agoda-scraper): hotel prices and availability on Agoda.
 - [Despegar Hotel Scraper](https://apify.com/knagymate/despegar-scraper): hotel prices from Despegar and Decolar.
+
+## Support
+
+Found a bug or need another field? Open an issue on the [Issues tab of the Actor](https://apify.com/knagymate/hotwire-scraper/issues). The [Store page](https://apify.com/knagymate/hotwire-scraper) also shows the current price.
 
 ## License
 
