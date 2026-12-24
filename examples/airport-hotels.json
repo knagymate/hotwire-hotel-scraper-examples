@@ -1,0 +1,10 @@
+{
+  "search": "LAX",
+  "checkIn": "2027-02-16",
+  "checkOut": "2027-02-17",
+  "adults": 1,
+  "amenities": [
+    "airport_transportation_included"
+  ],
+  "maxItems": 50
+}

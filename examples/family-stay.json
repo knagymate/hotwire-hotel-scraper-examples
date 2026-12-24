@@ -1,0 +1,15 @@
+{
+  "search": "Orlando",
+  "checkIn": "2027-04-05",
+  "checkOut": "2027-04-10",
+  "adults": 2,
+  "childrenAges": [
+    4,
+    9
+  ],
+  "amenities": [
+    "pool"
+  ],
+  "minGuestRating": "8",
+  "maxItems": 50
+}

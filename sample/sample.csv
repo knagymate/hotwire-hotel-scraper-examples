@@ -1,0 +1,61 @@
+name,isHotRate,area,starRating,reviewScore,reviewCount,pricePerNight,totalPrice,originalTotalPrice,discountPercent,priceCurrency,roomsLeft,isAvailable,destination,checkIn,checkOut,nights,rooms,adults,children,scrapedAt
+4-star Casino,True,West of Strip - Sahara Ave,4,8.8,4602,81,286,368,22.3,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,Downtown - Fremont Street - Slotzilla Zip Line,4,8.4,5888,108,333,390,14.6,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Hotel,True,Spring Valley,4,8.8,1012,132,367,621,40.9,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,East Strip - Flamingo Road,4,9.2,10057,123,383,482,20.5,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,North Strip,4,8.8,26386,118,392,575,31.8,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,Henderson,4,8.8,3845,135,410,,,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4.5-star Casino,True,North Strip - Sammy Davis Jr,4.5,8.8,15085,127,415,,,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,North Las Vegas - Aliante Golf,4,8.8,1869,147,415,840,50.6,USD,6,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Resort,True,North Strip,4,9,9913,147,427,595,28.2,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Hotel,True,Las Vegas Convention Center,4,8.6,1500,168,451,499,9.6,USD,5,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4.5-star Casino,True,Henderson Executive Airport,4.5,9.4,3839,160,457,525,13,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+5-star Casino,True,North Strip - Sammy Davis Jr,5,9,6407,150,467,,,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4.5-star Casino,True,South Strip - Welcome to Las Vegas Sign,4.5,8.6,19656,154,471,,,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4.5-star Casino,True,West of Strip - Flamingo Rd,4.5,8.6,5121,163,472,571,17.3,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Casino,True,Summerlin - Rampart Casino,4,9,2875,172,475,696,31.8,USD,,True,"Las Vegas, Nevada, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+SOVEL HOTEL By Downtown Miami,False,Miami,2,5.6,5,135,334,410,18.5,USD,1,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Kompose Boutique Hotel Miami Airport,False,Miami,3,9.2,5782,295,690,750,8,USD,1,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Kasa El Paseo Miami Beach,False,6 min walk to Miami Beach,3.5,8.6,1413,224,560,650,13.8,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Barcelona Studios Guesthouse,False,7 min walk to Miami Beach,2,9.4,314,234,601,695,13.5,USD,1,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Westover Arms Hotel,False,1 min walk to Surfside Beach,2,8,485,220,536,,,USD,4,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Jefferson Hotel,False,Miami,2,8.8,159,170,454,,,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Oceanside Inn on Seabreeze,False,,2,7,13,209,472,,,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Claremont Hotel,False,3 min walk to Miami Beach,2,7.8,50,222,574,664,13.6,USD,6,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Kasa La Flora Miami Beach,False,4 min walk to Lummus Park Beach,3.5,8.4,970,271,667,776,14,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Hotel Rendale Miami Beach,False,3 min walk to Surfside Beach,3.5,8,164,221,568,736,22.8,USD,1,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+"Kenmore Village Hotel, South Beach",False,6 min walk to Lummus Park Beach,4,8.4,3199,299,762,933,18.3,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Collins Court South Beach,False,4 min walk to Lummus Park Beach,3,7.4,3,278,716,,,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Corendon Beach Plaza South Beach Miami,False,3 min walk to Lummus Park Beach,4,8.6,218,333,849,1039,18.3,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Alamo Hotel,False,3 min walk to Surfside Beach,3,9.2,249,264,680,,,USD,,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Four Seasons Hotel Miami,False,Miami,5,9.6,1001,1020,2441,,,USD,4,True,"Miami Beach, Florida, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+1 Hotel Central Park,False,New York,5,9,1006,504,1276,1772,28,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Hotel,True,Times Square,4,9,4035,232,667,1126,40.8,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4.5-star Hotel,True,Central Park South,4.5,8.8,1500,461,1156,1609,28.2,USD,5,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Hotel Riu Plaza New York Times Square,False,New York,4,9,3518,317,800,1251,36.1,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+"The Langham, New York, Fifth Avenue",False,New York,5,9.6,1002,560,1291,1719,24.9,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Hotel Riu Plaza Manhattan Times Square,False,New York,4,9.2,4278,293,746,1163,35.9,USD,6,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Park Lane New York,False,New York,5,8.4,1916,538,1355,1724,21.4,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+The Mark,False,New York,5,9.6,725,1436,3302,3668,10,USD,5,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+5-star Boutique,True,Upper East Side,5,9.4,930,1316,3028,3384,10.5,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Faena New York,False,New York,5,9.8,140,842,1947,2288,14.9,USD,1,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+4-star Hotel,True,Central Park South,4,9,2185,299,777,1110,30,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Baccarat Hotel and Residences New York,False,New York,5,9.4,606,1256,2888,3209,10,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+5-star Hotel,True,Central Park South,5,8.4,1916,425,1095,1394,21.4,USD,,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+3-star Hotel,True,Times Square,3,8.8,8342,166,387,684,43.4,USD,1,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+Elegant Harlem Suites,False,New York,2,6.6,16,489,1304,1584,17.7,USD,4,True,"New York, New York, United States of America",2027-03-12,2027-03-14,2,1,2,0,2026-12-23
+3.5-star Resort,True,Lake Buena Vista North,3.5,8.6,4032,61,512,602,15,USD,4,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+3-star Hotel,True,Lake Buena Vista South,3,8.6,3268,51,459,548,16.2,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+Hilton Vacation Club Grande Villas Orlando,False,Orlando,3.5,9.2,3229,167,1053,1288,18.2,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+Wyndham Lake Buena Vista – Disney Springs® Area,False,Lake Buena Vista,4,8.8,2901,162,1123,1284,12.5,USD,2,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+Conrad Orlando at Evermore,False,Orlando,5,9.6,644,842,4988,,,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+Holiday Inn Resort Orlando - Lake Buena Vista by IHG,False,Orlando,3.5,8.6,4032,85,647,,,USD,4,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+4-star Resort,True,SeaWorld - International Drive South,4,8.8,1001,169,1125,,,USD,2,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+2.5-star Hotel,True,Disney Maingate - Celebration - Old Town,2.5,9,3975,59,456,765,40.4,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+4-star Resort,True,Lake Buena Vista North,4,8,1606,158,1037,1146,9.5,USD,4,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+"Magic Moment Resort & Kids Club, Dazzler Select by Wyndham",False,Kissimmee,3,8.6,3268,75,593,699,15.2,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+4-star Hotel,True,Disney Springs,4,8.8,2901,122,901,1289,30.1,USD,2,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+"Coco Key Resort, an Ascend Collection Resort",False,Orlando,3.5,8,4292,133,1004,,,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+4-star Resort,True,Lake Buena Vista South,4,8.8,1073,117,838,917,8.6,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+3.5-star Resort,True,Universal Orlando - I-drive North,3.5,8,4292,117,916,,,USD,,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23
+4-star Resort,True,Disney Springs,4,8.6,2105,231,1542,,,USD,1,True,"Orlando, Florida, United States of America",2027-04-05,2027-04-10,5,1,2,2,2026-12-23

@@ -1,0 +1,12 @@
+{
+  "search": "Las Vegas",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "rateType": "hot_rate",
+  "starRating": [
+    "4",
+    "5"
+  ],
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

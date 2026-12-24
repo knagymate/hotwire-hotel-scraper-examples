@@ -1,0 +1,8 @@
+{
+  "search": "Miami Beach",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "rateType": "standard",
+  "onlyAvailable": true,
+  "maxItems": 50
+}

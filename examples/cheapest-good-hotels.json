@@ -1,0 +1,9 @@
+{
+  "search": "Chicago",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "sortBy": "price_low_to_high",
+  "maxPrice": 120,
+  "minGuestRating": "8",
+  "maxItems": 50
+}
