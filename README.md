@@ -118,6 +118,14 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Price a family stay | Five nights for two adults and two children, only hotels with a pool and a guest score of at least 8. | [family-stay.json](examples/family-stay.json) | [Run it](https://apify.com/knagymate/hotwire-scraper) |
 | Compare airport hotels | One night for one adult near Los Angeles airport, with Hotwire's airport shuttle filter. Hotwire also lists hotels almost 50 miles away, so use `distance` to keep the near ones. | [airport-hotels.json](examples/airport-hotels.json) | [Run it](https://apify.com/knagymate/hotwire-scraper) |
 
+### Guess the hotel behind a Hot Rate
+
+[identify_hot_rates.py](examples/identify_hot_rates.py) searches hidden and named rates together and looks for named hotels with the same stars, guest score and review count as each Hot Rate deal. If exactly one fits, it prints the likely hotel and the difference between the two prices. This is a guess, not a confirmation: Hotwire names the hotel only after booking. It asks for up to 100 hotels and stops before the run can cost more than 1 dollar.
+
+```bash
+python identify_hot_rates.py
+```
+
 ## Integrations
 
 - **Make, Zapier and n8n**: send new prices to Google Sheets, Slack or Airtable, for example when `discountPercent` is high.
